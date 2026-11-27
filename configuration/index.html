@@ -3134,19 +3134,19 @@ csv_field_templates:
 <td>csv_id_to_node_id_map_path</td>
 <td></td>
 <td>[temp_dir]/csv_id_to_node_id_map.db</td>
-<td>Directory path to the SQLite database filename used to store CSV row ID to node ID mappings for nodes created during <code>create</code> and <code>create_from_files</code> tasks. If you want to store your map database outside of the temporary directory, use an absolute path to the database file for this setting. If you want to disable population of this database, set this config setting to <code>false</code>.</td>
+<td>Absolute path to the SQLite database filename used to store CSV row ID to node ID mappings for nodes created during <code>create</code> and <code>create_from_files</code> tasks. If you want to store your map database outside of the temporary directory, use an absolute path to the database file for this setting. If you want to disable population of this database, set this config setting to <code>false</code>. This setting does the same thing as using the <code>csv_id_to_node_id_map_dir</code> and <code>csv_id_to_node_id_map_filename</code> settings in combination.</td>
 </tr>
 <tr>
 <td>csv_id_to_node_id_map_dir</td>
 <td></td>
 <td>Value of the <code>temp_dir</code> setting.</td>
-<td>Directory path to the SQLite database filename used to store CSV row ID to node ID mappings for nodes created during <code>create</code> and <code>create_from_files</code> tasks. This setting does the same thing as <code>csv_id_to_node_id_map_path</code> but is named more descriptively and will likely replace <code>csv_id_to_node_id_map_path</code> in the future.</td>
+<td>Absolute or relative directory path to the SQLite database filename used to store CSV row ID to node ID mappings for nodes created during <code>create</code> and <code>create_from_files</code> tasks.</td>
 </tr>
 <tr>
 <td>csv_id_to_node_id_map_filename</td>
 <td></td>
+<td>csv_id_to_node_id_map.db</td>
 <td>Filename of the SQLite database file. Does not require a <code>.db</code> extension.</td>
-<td></td>
 </tr>
 <tr>
 <td>query_csv_id_to_node_id_map_for_parents</td>

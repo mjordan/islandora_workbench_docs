@@ -1743,14 +1743,23 @@
 <p>The value of the <code>--remove_entries_before</code> and <code>--remove_entries_after</code> arguments is a date string that can take the form <code>yyyy-mm-dd hh:mm:ss</code> or any truncated version of that format, e.g. <code>yyyy-mm-dd hh:mm</code>, <code>yyyy-mm-dd hh</code>, or <code>yyyy-mm-dd</code>. Any rows in the database table that have a <code>timestamp</code> value that matches the date value will be deleted from the database. Note that if your timestamp value has a space in it, you need to wrap it quotation marks as illustrated above; if you don't, the script will delete all the entries on the timestamp value before the space, in other words, that day.</p>
 <h3 id="defining-the-location-of-your-csv-id-to-node-id-map-file">Defining the location of your CSV ID to node ID map file</h3>
 <p>As noted above, the default location for the CSV ID to node ID map database file is in the computer's temporary directory. It is a good idea to define the location of this file somewhere where 1) it will not be delete on system restart and 2) optionally, it is accessible by multiple Workbench users.</p>
+<p>The three config settings availabled to determine the location of the map database file are:</p>
+<ul>
+<li><code>csv_id_to_node_id_map_path</code>: Absolute path to the SQLite database file. This setting does the same thing as using the <code>csv_id_to_node_id_map_dir</code> and <code>csv_id_to_node_id_map_filename</code> settings in combination.</li>
+<li><code>csv_id_to_node_id_map_dir</code>: Absolute or relative path to the directory in which to store the SQLite database file.</li>
+<li><code>csv_id_to_node_id_map_filename</code>: Filename of the SQLite database file. Does not require a <code>.db</code> extension.</li>
+</ul>
 <p>Some systems, for example Linux distibutions based on Ubuntu, wipe the <code>/tmp</code> directory on reboot. If your map database file is in that directory, all of its contents will be lost.</p>
 <p>On many Windows computers, the system temporary directory is specific to each user (e.g. <code>c:\users\mjordan\AppData\Local\Temp</code>). If you are using Islandora Workbench in an environment where multiple users are using it to create content, you may want to have all users share a common map database file, for example on a shared Windows drive.</p>
 <pre><code># '.' is the current Workbench directory, but any relative or absolute path is OK.
 csv_id_to_node_id_map_dir: .
-csv_id_to_node_id_map_filename: mymap.db
+csv_id_to_node_id_map_filename: shared_csv_id_to_node_id_map.db
 </code></pre>
 <p>The value of <code>csv_id_to_node_id_map_dir</code> doesn't have to be <code>.</code> (Workbench's current directory). Any directory path is valid, as long as it exists and is writable by the user running Workbench. If you are working in a distributed environment, where multiple people are running Workbench, the directory and file need to be writable by all users who run Workbench.</p>
-<p>You can easily move a database file into another directory (from the default temporary directory location) as long as you configure Workbench to use that new location going forward. If you want all your Workbench users to start using a shared database, you can combine the data in multiple database files by using the <code>manage_csv_to_node_id_map.py</code> script as described above and have all users use the new combined database file.</p>
+<pre><code># Using a Windows share to store the map.
+csv_id_to_node_id_map_path: \\some.windows.file.share.org\share_name\files\shared_csv_id_to_node_id_map.db
+</code></pre>
+<p>You can move a database file into another directory (from the default temporary directory location) as long as you configure Workbench to use that new location going forward. If you want all your Workbench users to start using a shared database, you can combine the data in multiple database files by using the <code>manage_csv_to_node_id_map.py</code> script as described above and have all users use the new combined database file.</p>
 <h3 id="host-values-in-the-map">"host" values in the map</h3>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
