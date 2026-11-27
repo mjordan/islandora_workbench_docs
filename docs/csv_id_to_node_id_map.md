@@ -54,6 +54,12 @@ The value of the `--remove_entries_before` and `--remove_entries_after` argument
 
 As noted above, the default location for the CSV ID to node ID map database file is in the computer's temporary directory. It is a good idea to define the location of this file somewhere where 1) it will not be delete on system restart and 2) optionally, it is accessible by multiple Workbench users.
 
+The three config settings availabled to determine the location of the map database file are:
+
+- `csv_id_to_node_id_map_path`: Absolute path to the SQLite database file. This setting does the same thing as using the `csv_id_to_node_id_map_dir` and `csv_id_to_node_id_map_filename` settings in combination.
+- `csv_id_to_node_id_map_dir`: Absolute or relative path to the directory in which to store the SQLite database file.
+- `csv_id_to_node_id_map_filename`: Filename of the SQLite database file. Does not require a `.db` extension.
+
 Some systems, for example Linux distibutions based on Ubuntu, wipe the `/tmp` directory on reboot. If your map database file is in that directory, all of its contents will be lost.
 
 On many Windows computers, the system temporary directory is specific to each user (e.g. `c:\users\mjordan\AppData\Local\Temp`). If you are using Islandora Workbench in an environment where multiple users are using it to create content, you may want to have all users share a common map database file, for example on a shared Windows drive.
@@ -61,12 +67,17 @@ On many Windows computers, the system temporary directory is specific to each us
 ```
 # '.' is the current Workbench directory, but any relative or absolute path is OK.
 csv_id_to_node_id_map_dir: .
-csv_id_to_node_id_map_filename: mymap.db
+csv_id_to_node_id_map_filename: shared_csv_id_to_node_id_map.db
 ```
 
 The value of `csv_id_to_node_id_map_dir` doesn't have to be `.` (Workbench's current directory). Any directory path is valid, as long as it exists and is writable by the user running Workbench. If you are working in a distributed environment, where multiple people are running Workbench, the directory and file need to be writable by all users who run Workbench.
 
-You can easily move a database file into another directory (from the default temporary directory location) as long as you configure Workbench to use that new location going forward. If you want all your Workbench users to start using a shared database, you can combine the data in multiple database files by using the `manage_csv_to_node_id_map.py` script as described above and have all users use the new combined database file.
+```
+# Using a Windows share to store the map.
+csv_id_to_node_id_map_path: \\some.windows.file.share.org\share_name\files\shared_csv_id_to_node_id_map.db
+```
+
+You can move a database file into another directory (from the default temporary directory location) as long as you configure Workbench to use that new location going forward. If you want all your Workbench users to start using a shared database, you can combine the data in multiple database files by using the `manage_csv_to_node_id_map.py` script as described above and have all users use the new combined database file.
 
 ### "host" values in the map
 

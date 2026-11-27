@@ -2,6 +2,7 @@ You may also be interested in change log items recorded in [2025](/islandora_wor
 
 ### main branch (no tag/release)
 
+* November 17, 2026: Merged (commit 9338b4d) [PR 1155](https://github.com/mjordan/islandora_workbench/pull/1155) to fix the recent "Provided encryption key cannot decrypt the credentials file: name 'Fernet' is not defined" error.
 * September 14, 2026: Resolved (commit f538a65) [issue 1154](https://github.com/mjordan/islandora_workbench/issues/1154).
 * November 11, 2026: Merged (commit dec9b1f) [PR 1147](https://github.com/mjordan/islandora_workbench/pull/1147).
 * November 9, 2026: Merged (commit c116d3c) [PR 1153](https://github.com/mjordan/islandora_workbench/pull/1153).
@@ -28,6 +29,8 @@ You may also be interested in change log items recorded in [2025](/islandora_wor
 
 ### Documentation
 
+* November 27, 2026: Updated "[Configuration](/islandora_workbench_docs/configuration/)" and ["Using the CSV ID to node ID map](/islandora_workbench_docs/csv_id_to_node_id_map/) for clarity and completeness.
+* November 17, 2026: Updated "[Configuration](/islandora_workbench_docs/configuration/)" to add `additional_files` setting to the "Exporting CSV and files settings" section.
 * November 14, 2026: Updated "[User management](/islandora_workbench_docs/user_management/)" to clarify use of the decryption key.
 * November 13, 2026: Added documentation for [exporting nodes and their members](/islandora_workbench_docs/exporting_content/#exporting-nodes-together-with-their-members).
 * October 14, 2026: Corrected out of date language in "[Choosing a task](/islandora_workbench_docs/choosing_a_task)".
