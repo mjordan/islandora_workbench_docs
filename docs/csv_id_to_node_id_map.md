@@ -56,7 +56,7 @@ As noted above, the default location for the CSV ID to node ID map database file
 
 The three config settings availabled to determine the location of the map database file are:
 
-- `csv_id_to_node_id_map_path`: Absolute path to the SQLite database file. This setting does the same thing as using the `csv_id_to_node_id_map_dir` and `csv_id_to_node_id_map_filename` settings in combination.
+- `csv_id_to_node_id_map_path`: Absolute path to the SQLite database file. This setting does the same thing as using the `csv_id_to_node_id_map_dir` and `csv_id_to_node_id_map_filename` settings in combination. If present in your configuration, this setting overrides `csv_id_to_node_id_map_dir` and `csv_id_to_node_id_map_filename`.
 - `csv_id_to_node_id_map_dir`: Absolute or relative path to the directory in which to store the SQLite database file.
 - `csv_id_to_node_id_map_filename`: Filename of the SQLite database file. Does not require a `.db` extension.
 
