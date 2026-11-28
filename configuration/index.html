@@ -3134,7 +3134,7 @@ csv_field_templates:
 <td>csv_id_to_node_id_map_path</td>
 <td></td>
 <td>[temp_dir]/csv_id_to_node_id_map.db</td>
-<td>Absolute path to the SQLite database filename used to store CSV row ID to node ID mappings for nodes created during <code>create</code> and <code>create_from_files</code> tasks. If you want to store your map database outside of the temporary directory, use an absolute path to the database file for this setting. If you want to disable population of this database, set this config setting to <code>false</code>. This setting does the same thing as using the <code>csv_id_to_node_id_map_dir</code> and <code>csv_id_to_node_id_map_filename</code> settings in combination.</td>
+<td>Absolute path to the SQLite database filename used to store CSV row ID to node ID mappings for nodes created during <code>create</code> and <code>create_from_files</code> tasks. If you want to store your map database outside of the temporary directory, use an absolute path to the database file for this setting. If you want to disable population of this database, set this config setting to <code>false</code>. This setting does the same thing as using the <code>csv_id_to_node_id_map_dir</code> and <code>csv_id_to_node_id_map_filename</code> settings in combination. If present in your configuration, this setting overrides <code>csv_id_to_node_id_map_dir</code> and <code>csv_id_to_node_id_map_filename</code>.</td>
 </tr>
 <tr>
 <td>csv_id_to_node_id_map_dir</td>
