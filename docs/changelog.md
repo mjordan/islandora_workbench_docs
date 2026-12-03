@@ -2,6 +2,7 @@ You may also be interested in change log items recorded in [2025](/islandora_wor
 
 ### main branch (no tag/release)
 
+* December 3, 2025: Merged (commit 422573f) [PR 1162](https://github.com/mjordan/islandora_workbench/pull/1162).
 * November 17, 2026: Merged (commit 9338b4d) [PR 1155](https://github.com/mjordan/islandora_workbench/pull/1155) to fix the recent "Provided encryption key cannot decrypt the credentials file: name 'Fernet' is not defined" error.
 * September 14, 2026: Resolved (commit f538a65) [issue 1154](https://github.com/mjordan/islandora_workbench/issues/1154).
 * November 11, 2026: Merged (commit dec9b1f) [PR 1147](https://github.com/mjordan/islandora_workbench/pull/1147).
