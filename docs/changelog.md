@@ -30,6 +30,7 @@ You may also be interested in change log items recorded in [2025](/islandora_wor
 
 ### Documentation
 
+* December 15, 2026: Fixed some broken links in the "[Exporting CSV and file settings](/islandora_workbench_docs/configuration/#exporting-csv-and-files-settings)" section of the configuration settings page.
 * November 27, 2026: Updated "[Configuration](/islandora_workbench_docs/configuration/)" and ["Using the CSV ID to node ID map](/islandora_workbench_docs/csv_id_to_node_id_map/) for clarity and completeness.
 * November 17, 2026: Updated "[Configuration](/islandora_workbench_docs/configuration/)" to add `additional_files` setting to the "Exporting CSV and files settings" section.
 * November 14, 2026: Updated "[User management](/islandora_workbench_docs/user_management/)" to clarify use of the decryption key.
