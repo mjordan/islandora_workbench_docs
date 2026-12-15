@@ -2538,7 +2538,6 @@ csv_field_templates:
 </tbody>
 </table>
 <h3 id="exporting-csv-and-files-settings">Exporting CSV and files settings</h3>
-<p>See "<a href="/islandora_workbench_docs/generating_csv_files/">Generating CSV files</a>" section for more information.</p>
 <table>
 <thead>
 <tr>
@@ -2559,25 +2558,25 @@ csv_field_templates:
 <td>output_csv_include_input_csv</td>
 <td></td>
 <td>false</td>
-<td>Used in "create" tasks in conjunction with <code>output_csv</code>. Include in the output CSV all the fields (and their values) from the input CSV.</td>
+<td>Used in "create" tasks in conjunction with <code>output_csv</code>. Include in the output CSV all the fields (and their values) from the input CSV. See "<a href="/islandora_workbench_docs/exporting_content/">Exporting a CSV file containing node data</a>" for more information.</td>
 </tr>
 <tr>
 <td>export_csv_term_mode</td>
 <td></td>
 <td>tid</td>
-<td>Used in "export_csv" tasks to indicate whether vocabulary term IDs or names are included in the output CSV file. Set to "tid" (the default) to include term IDs, or set to "name" to include term names. See "<a href="/islandora_workbench_docs/generating_csv_files/#exporting-field-data-into-a-csv-file">Exporting field data into a CSV file</a>" for more information.</td>
+<td>Used in "export_csv" tasks to indicate whether vocabulary term IDs or names are included in the output CSV file. Set to "tid" (the default) to include term IDs, or set to "name" to include term names. See "<a href="/islandora_workbench_docs/exporting_content/">Exporting a CSV file containing node data</a>" for more information.</td>
 </tr>
 <tr>
 <td>export_csv_field_list</td>
 <td></td>
 <td>[] (empty list)</td>
-<td>List of fields to include in exported CSV data. If empty, all fields will be included.  See "<a href="/islandora_workbench_docs/generating_csv_files/#using-a-drupal-view-to-identify-content-to-export-as-csv">Using a Drupal View to identify content to export as CSV</a>" for more information.</td>
+<td>List of fields to include in exported CSV data. If empty, all fields will be included. See "<a href="/islandora_workbench_docs/exporting_content/">Exporting a CSV file containing node data</a>" for more information.</td>
 </tr>
 <tr>
 <td>view_parameters</td>
 <td></td>
 <td></td>
-<td>List of URL parameter/value strings to include in requests to a View. See "<a href="/islandora_workbench_docs/generating_csv_files/#using-a-drupal-view-to-identify-content-to-export-as-csv">Using a Drupal View to identify content to export as CSV</a>" for more information.</td>
+<td>List of URL parameter/value strings to include in requests to a View. See "<a href="/islandora_workbench_docs/exporting_content/#using-a-drupal-view-to-identify-content-to-export-as-csv">Using a Drupal View to identify content to export as CSV</a>" for more information.</td>
 </tr>
 <tr>
 <td>export_csv_file_path</td>
@@ -2589,13 +2588,13 @@ csv_field_templates:
 <td>export_file_directory</td>
 <td></td>
 <td></td>
-<td>Used in the "export_csv" and "get_data_from_view" tasks. The path to the directory where files corresponding to the data in the CSV output file will be written. If the directory doesn't exist, Workbench will create it (but not any leading directories); if Workbench cannot create the directory, it will exit.</td>
+<td>Used in the "export_csv" and "get_data_from_view" tasks. The path to the directory where files corresponding to the data in the CSV output file will be written. If the directory doesn't exist, Workbench will create it (but not any leading directories); if Workbench cannot create the directory, it will exit. See "<a href="/islandora_workbench_docs/exporting_media/">Exporting media</a>" for more information.</td>
 </tr>
 <tr>
 <td>export_file_url_instead_of_download</td>
 <td></td>
 <td>false</td>
-<td>Used in the "export_csv" and "get_data_from_view" tasks. Tells Workbench to not download media files but instread to export the direct URLs to the files.</td>
+<td>Used in the "export_csv" and "get_data_from_view" tasks. Tells Workbench to not download media files but instread to export the direct URLs to the files. See "<a href="/islandora_workbench_docs/exporting_media/">Exporting media</a>" for more information.</td>
 </tr>
 <tr>
 <td>include_members</td>
@@ -2619,7 +2618,7 @@ csv_field_templates:
 <td>additional_files</td>
 <td></td>
 <td></td>
-<td>Used in <code>export_csv</code> and <code>get_data_from_view</code> tasks to indicate which media to export. See "<a href="/islandora_workbench_docs/generating_csv_files/#exporting-image-video-etc-files-along-with-csv-data">Exporting image, video, etc. files along with CSV data</a>" for more information. Also used in <code>create</code> and <code>add_media</code> tasks to map a set of CSV field names to media use terms IDs to create additional media (additional to the media created from the file named in the "file" column, that is). See "<a href="/islandora_workbench_docs/adding_multiple_media">Adding multiple media</a>" for more information.</td>
+<td>Used in <code>export_csv</code> and <code>get_data_from_view</code> tasks to indicate which media to export. See "<a href="/islandora_workbench_docs/exporting_media/">Exporting media</a>" for more information. Also used in <code>create</code> and <code>add_media</code> tasks to map a set of CSV field names to media use terms IDs to create additional media (additional to the media created from the file named in the "file" column, that is). See "<a href="/islandora_workbench_docs/adding_multiple_media">Adding multiple media</a>" for more information.</td>
 </tr>
 </tbody>
 </table>
